@@ -1,0 +1,197 @@
+{
+  "_meta": {
+    "source": "Планировка 1.dwg (AutoCAD R2018, AC1032)",
+    "limits": "Текст/размеры в AcDs не читаются LibreDWG; ID и площади — геометрическая реконструкция"
+  },
+  "floor": "Подвал",
+  "scale": "1:100",
+  "drawing_span_m": {
+    "x": 25.0,
+    "y": 19.0
+  },
+  "rooms": [
+    {
+      "id": "1",
+      "area": 16.1,
+      "dimensions": {
+        "w": 6.53,
+        "h": 2.46
+      }
+    },
+    {
+      "id": "2",
+      "area": 13.0,
+      "dimensions": {
+        "w": 6.53,
+        "h": 2.0
+      }
+    },
+    {
+      "id": "3",
+      "area": 10.4,
+      "dimensions": {
+        "w": 4.04,
+        "h": 2.56
+      }
+    },
+    {
+      "id": "4",
+      "area": 10.1,
+      "dimensions": {
+        "w": 3.93,
+        "h": 2.56
+      }
+    },
+    {
+      "id": "5",
+      "area": 9.7,
+      "dimensions": {
+        "w": 3.93,
+        "h": 2.46
+      }
+    },
+    {
+      "id": "6",
+      "area": 8.1,
+      "dimensions": {
+        "w": 4.04,
+        "h": 2.0
+      }
+    },
+    {
+      "id": "7",
+      "area": 8.0,
+      "dimensions": {
+        "w": 3.11,
+        "h": 2.56
+      }
+    },
+    {
+      "id": "8",
+      "area": 7.8,
+      "dimensions": {
+        "w": 3.93,
+        "h": 2.0
+      }
+    },
+    {
+      "id": "9",
+      "area": 7.6,
+      "dimensions": {
+        "w": 4.04,
+        "h": 1.87
+      }
+    },
+    {
+      "id": "10",
+      "area": 7.3,
+      "dimensions": {
+        "w": 3.93,
+        "h": 1.87
+      }
+    },
+    {
+      "id": "11",
+      "area": 7.0,
+      "dimensions": {
+        "w": 4.04,
+        "h": 1.74
+      }
+    },
+    {
+      "id": "12",
+      "area": 6.8,
+      "dimensions": {
+        "w": 3.93,
+        "h": 1.74
+      }
+    },
+    {
+      "id": "13",
+      "area": 6.2,
+      "dimensions": {
+        "w": 2.43,
+        "h": 2.56
+      }
+    },
+    {
+      "id": "14",
+      "area": 6.2,
+      "dimensions": {
+        "w": 3.11,
+        "h": 2.0
+      }
+    },
+    {
+      "id": "15",
+      "area": 5.8,
+      "dimensions": {
+        "w": 3.11,
+        "h": 1.87
+      }
+    },
+    {
+      "id": "16",
+      "area": 5.4,
+      "dimensions": {
+        "w": 3.11,
+        "h": 1.74
+      }
+    },
+    {
+      "id": "17",
+      "area": 4.8,
+      "dimensions": {
+        "w": 2.43,
+        "h": 2.0
+      }
+    },
+    {
+      "id": "18",
+      "area": 4.6,
+      "dimensions": {
+        "w": 1.79,
+        "h": 2.56
+      }
+    },
+    {
+      "id": "19",
+      "area": 4.1,
+      "dimensions": {
+        "w": 3.11,
+        "h": 1.31
+      }
+    },
+    {
+      "id": "20",
+      "area": 4.1,
+      "dimensions": {
+        "w": 3.11,
+        "h": 1.3
+      }
+    }
+  ],
+  "walls": "несущие 400–500–600 мм",
+  "stairs": [
+    {
+      "type": "маршевая",
+      "tread_mm": 300,
+      "steps": 10,
+      "footprint_m": "2.7 x 1.4"
+    }
+  ],
+  "doors": {
+    "count": 56,
+    "note": "дуга показывает направление открывания"
+  },
+  "windows": {
+    "count": 28,
+    "note": "три параллельные линии в проёме"
+  },
+  "geometry_summary": {
+    "wall_segments": 203,
+    "opening_segments": 84,
+    "stair_segments": 15,
+    "detail_segments": 45
+  }
+}
